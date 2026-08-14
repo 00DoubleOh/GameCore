@@ -18,7 +18,9 @@ or any other complex setup step will be handled by the operating system itself.
 GameCore is designed to be as flexible and customizable as an end-user could dream of.
 If you want your system to look like the old XBox 360 UI, you can make that happen. If
 you prefer the charm of the switch, you can make that happen. If you want you own custom
-out of this world design, you can make it happen. You want it? It's yours my friend.
+out of this world design, you can make it happen. 
+
+You want it? It's yours my friend.
 
 GameCore is built around existing open-source technologies where applicable. Rather than developing an entire custom
 console operating system, platforms like discord, and steam, and moonlight for remote couch co-op are integrated into
