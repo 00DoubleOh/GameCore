@@ -29,12 +29,12 @@ Currently GameCore is in the planning/preparation phase
 
 The current future roadmap includes but is not limited to the following features
 
-A custom achievements framework with simulated 'Gamerscore'
-Custom user profiles that link to other external applications like steam or discord, and can be transferred between
+- A custom achievements framework with simulated 'Gamerscore'
+- Custom user profiles that link to other external applications like steam or discord, and can be transferred between
 different GameCore systems.
-Multiple User Accounts on the same system
-A custom avatar system reminiscent to the old XBox 360 avatars
-Full OPGS compatibility
+- Multiple User Accounts on the same system
+- A custom avatar system reminiscent to the old XBox 360 avatars
+- Full OPGS compatibility
 
 And much more!
 
